@@ -46,35 +46,8 @@ secure_chat_app/
 
 ## How It Works
 
-### Faster way to Setup and Run with Docker
-```bash
-docker pull nikesh111/securechat-app:latest
 
-docker run -d -e GEMINI_API_KEY=<your_api_key> -p 5000:5000 --name secure-chat-container nikesh111/securechat-app
 
-if you want SSL 'https://' use this 
-
-docker run -d -e USE_SSL=true -e GEMINI_API_KEY=<your_api_key> -p 5000:5000 --name secure-chat-container nikesh111/securechat-app
-
-```
-### To Build and Run with Docker
-```bash
-
-git clone https://github.com/Nikesh-Uprety/Secure_Flask_App-P-CryptoGraphy.git
-docker build -t secuire-chat-app .
-docker run -d -e GEMINI_API_KEY=<your_api_key> -p 5000:5000 --name secure-chat-container secuire-chat-app
-
-```
-
-1. **Setup and Installation**:
-
-  
-
-   - Clone: `git clone https://github.com/Nikesh-Uprety/Secure_Flask_App-P-CryptoGraphy.git`
-   - Install dependencies: `pip install -r requirements.txt`.
-   - Configure environment variables (e.g., `GEMINI_KEY`, `SECRET_KEY`) in a `.env` file.
-   - Initialize the database: `flask db init`, `flask db migrate`, `flask db upgrade`.
-   - Run the application: `flask run or python run.py`.
 
 2. **User Registration and Login**:
 
